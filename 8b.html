@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>week Days with switch case</title>
+<script>
+function showWeekDay() {
+let dayNumber = parseInt(prompt("Enter a number (1-7) for the weekday:"));
+let dayName ="";
+switch (daynumber) {
+case 1;
+dayname = "Sunday";
+break;
+case 2;
+dayname = "Monday";
+break;
+case 3;
+dayname = "Tuesday";
+break;
+case 4;
+dayname = "Wednesday";
+break;
+case 5;
+dayname = "Thursday";
+break;
+case 6;
+dayname = "Friday";
+break;
+case 7;
+dayname = "Saturday";
+break;
+dafult:
+dayName = "InValid input ! Please enter a number between 1 and 7.";
+}
+//Display result in dialog box
+alert(dayName);
+//Also display result inside wedpage
+document.getElementById("output").innerHTML =
+"<h2>" + dayname + "</h2>";
+}
+</scripy>
+<head>
+<body onload="showWeekDay()">
+<div id="output" style="text-align:center; margin-
+top:20px; font-family:Arial;"></div>
+</body>
+</html>
+

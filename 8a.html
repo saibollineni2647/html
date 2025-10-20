@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<HTML>
+<head>
+<meta charset="utrf-8">
+<title>larger number finder</title>
+<script>
+function findlargernumber() {
+// take three integer from user 
+let num1 = parseInt(prompt("enter the frist integer:"));
+let num2 = parseInt(prompt("enter the second intger:"));
+let num3 = parseInt(prompt("enter the third intger:"));
+let message ="";
+if(num1==num2 && num2==num3)
+message = "EQUAL NUMBERS";
+}
+else 
+{
+let largest = Math.max(num1, num2, num3);
+message = largest +"largest number";
+}
+alert(message);
+}
+</script>
+</head>
+<body onload ="findlargerNumber()">
+</body>
+</html>

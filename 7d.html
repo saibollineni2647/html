@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Test</title>
+    </head>
+    <body>
+        <h2>maths methods</h2>
+        <p id="output"></p>
+        <script>
+            let pivalue = Math.PI;
+            let evalue = Math.E;
+            let sqrt2value = Math.SQRT2;
+            let sqrtResult = Math.sqrt(16);
+            let powResult = Math.pow(2, 4);
+            let absResult = Math.abs(-25);
+            let ceilResult = Math.ceil(4.2);
+            let floorResult = Math.floor(4.7);
+            let roundResult = Math.round(4.5);
+            let maxResult = Math.max(5, 10, 15, 20);
+            let minResult = Math.min(5, 10, 15, 20);
+            let randomResult = Math.random();
+
+            document.getElementById("output").innerHTML =
+                "<b>Properties:</b><br>" +
+                "PI: " + pivalue + "<br>" +
+                "E: " + evalue + "<br>" +
+                "SQRT2: " + sqrt2value + "<br><br>" +
+
+                "<b>Methods:</b><br>" +
+                "sqrt(16): " + sqrtResult + "<br>" +
+                "pow(2,4): " + powResult + "<br>" +
+                "abs(-25): " + absResult + "<br>" +
+                "ceil(4.2): " + ceilResult + "<br>" +
+                "floor(4.7): " + floorResult + "<br>" +
+                "round(4.5): " + roundResult + "<br>" +
+                "max(5,10,15,20): " + maxResult + "<br>" +
+                "min(5,10,15,20): " + minResult + "<br>" +
+                "random(): " + randomResult + "<br>";
+        </script>
+    </body>
+</html>

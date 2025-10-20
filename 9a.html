@@ -1,0 +1,22 @@
+<head>
+<body>
+<h2>Find Factorial of a number</h2>
+
+<script>
+//function to calculate factorial
+function factorial(num) {
+let fact = 1;
+for (let i = 1; i<= num; i++) {
+fact *=i;
+}
+return fact;
+}
+
+//taking input from user
+let number =parseInt(prompt("Enter a number :"));
+//calling the function and displaying result
+let result = factorial(number);
+document.write("factorial of " + number + " is " + result);
+</script>
+</body>
+</html>

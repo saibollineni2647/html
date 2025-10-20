@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="utf-8">
+<title>literate object in javascript</title>
+<script>
+functiondisplayobjectData() {
+const person = {
+name: "Ramesh",
+age: 25,
+city: "Hyderbad"
+};
+let output="";
+
+//using for-in (loop over keys)
+output += "<h3>using for-in loop:</h3>;
+for (let key in person) {
+output +=key + ":"+ person[key] + "<br>";
+}
+
+//using forEach (on object.keys or object.values)
+output += "<h3>using forEach loop:</h3>";
+object.keys(person).forEach(function(key) {
+output += key + ": " + person[key] + " <br>";
+});
+
+//using for-of (on object.entries)
+output += ",h3>using for-of loop:</h3>";
+for(let [key,value] of object.entries (person )) {
+output += key + ":" :" + Value + "<br>";
+}
+
+document.getElementById("result").innerHTMl = output;
+}
+</script>
+</head>
+<body onload="displayObjectData()">
+<h2 style="text-align:center;">Display object Data using loops</h2>
+<div id="result" style="margin:20px;font-family:Arial; font-size:16px;">
+</div>
+</body>
+</html>
+
